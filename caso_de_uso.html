@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta charset="UTF-8">
+    <title>Diagrama de Casos de Uso</title>
+    <script type="module">
+      import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@10/dist/mermaid.esm.min.mjs';
+      mermaid.initialize({ startOnLoad: true });
+    </script>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 30px; background: #f7f7f7;}
+        .mermaid { background: #fff; padding: 2rem; border-radius: 1.2rem; box-shadow: 0 2px 12px #0002;}
+        h2 { margin-top: 2em; color: #274472;}
+    </style>
+</head>
+<body>
+    <h1>Diagrama de Casos de Uso</h1>
+    <h2>Usuarios y Administradores</h2>
+    <div class="mermaid">
+        %% Diagrama de casos de uso - MermaidJS
+        %% https://mermaid-js.github.io/mermaid/#/usecaseDiagram
+        usecaseDiagram
+          actor Usuario
+          actor Administrador
+
+          Usuario --> (Buscar productos)
+          Usuario --> (Ver detalles de producto)
+          Usuario --> (Agregar al carrito)
+          Usuario --> (Registrarse/Iniciar sesión)
+          Usuario --> (Completar compra)
+          Usuario --> (Navegar otras secciones)
+
+          Administrador --> (Iniciar sesión como administrador)
+          Administrador --> (Gestionar productos)
+          Administrador --> (Gestionar categorías)
+          Administrador --> (Gestionar usuarios)
+          Administrador --> (Gestionar pedidos)
+          Administrador --> (Generar reportes)
+    </div>
+    <p>Este diagrama refleja los principales casos de uso de usuarios y administradores según el sistema propuesto.</p>
+</body>
+</html>

@@ -1,0 +1,269 @@
+/* ==== General ==== */
+body {
+    background: #f5f7fa;
+    font-family: 'Inter', 'Segoe UI', Arial, sans-serif;
+    color: #222;
+    margin: 0;
+    padding: 0;
+    font-size: 1.08rem;
+    line-height: 1.7;
+}
+h2, .h2 {
+    color: #22313F;
+    font-weight: 800;
+    margin-bottom: 2rem;
+    text-align: center;
+    font-size: 2.2rem;
+    letter-spacing: -1px;
+}
+label, .form-label {
+  font-weight: 600;
+  color: #34806c;
+  font-size: 0.98rem;
+}
+.form-control {
+  border-radius: 8px;
+  border: 1px solid #ddebe2;
+  padding: 12px 15px;
+  font-size: 1.04rem;
+}
+
+.form-control:focus {
+  border-color: #22b573;
+  box-shadow: 0 0 0 0.18rem rgba(34,181,115,0.10);
+}
+
+@media (max-width: 700px) {
+    h2, .h2 { font-size: 1.35rem !important; }
+}
+
+/* ==== Navbar ==== */
+.navbar {
+    background: #22313F !important;
+    padding-top: 0.4rem;
+    padding-bottom: 0.4rem;
+}
+.navbar-brand {
+    color: #22b573 !important;
+    font-size: 1.7rem;
+    font-weight: 800;
+    letter-spacing: 1px;
+    padding-left: .7rem;
+}
+.navbar-nav .nav-link {
+    color: #f7f7f7 !important;
+    font-weight: 500;
+    margin-right: 12px;
+    transition: color .17s;
+}
+.navbar-nav .nav-link.active,
+.navbar-nav .nav-link:hover {
+    color: #22b573 !important;
+}
+@media (max-width: 767px) {
+    .navbar-brand { font-size: 1.15rem; }
+    .navbar-nav .nav-link { font-size: 1rem; margin-right: 2px;}
+}
+
+/* ==== HERO ==== */
+#hero {
+    min-height: 47vh;
+    background: 
+      linear-gradient(90deg,rgba(34,49,63,0.80) 0%, rgba(34,181,115,0.36) 100%),
+      url('../image/image.webp') center center/cover no-repeat;
+    color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 60px 0 30px 0;
+    position: relative;
+}
+#hero h1 {
+    color: #fff !important;
+    font-size: 3.2rem;
+    font-weight: 600;
+    letter-spacing: 1px;
+}
+#hero p {
+    color: #f8f8f8 !important;
+    font-size: 1.5rem;
+    font-weight: 400;
+}
+#hero .btn {
+    background: #22b573;
+    border: none;
+    color: #fff;
+    font-size: 1.15rem;
+    padding: 14px 40px;
+    border-radius: 30px;
+    margin-top: 22px;
+    font-weight: 600;
+    box-shadow: 0 2px 8px rgba(34,181,115,0.14);
+}
+#hero .btn:hover {
+    background: #188a45;
+}
+@media (max-width: 768px) {
+    #hero h1 { font-size: 2.1rem; }
+    #hero p  { font-size: 1rem; }
+    #hero { padding: 40px 0 15px 0; }
+}
+
+/* ==== Secciones ==== */
+section {
+    background: #fff;
+    padding-top: 50px;
+    padding-bottom: 50px;
+}
+section:nth-of-type(even) {
+    background: #f5f7fa;
+}
+
+/* ==== Servicios ==== */
+#services .row {
+    flex-wrap: wrap;
+}
+#services .card {
+    min-height: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border-radius: 15px;
+    box-shadow: 0 3px 16px rgba(34,181,115,0.08);
+    transition: transform .15s, box-shadow .15s;
+    margin-bottom: 22px;
+    border: none;
+}
+#services .card:hover {
+    transform: translateY(-5px) scale(1.03);
+    box-shadow: 0 8px 24px rgba(34,181,115,0.13);
+}
+#services .card-img-top {
+    width: 100% !important;
+    height: 120px !important;
+    object-fit: contain !important;
+    background: #f8f9fa !important;
+    padding: 10px !important;
+    border-radius: 0 !important;
+}
+@media (max-width: 991px) {
+    #services .card-img-top { height: 90px !important; }
+}
+@media (max-width: 767px) {
+    #services .card-img-top { height: 70px !important; }
+    #services .card-title { font-size: 1rem;}
+    #services .row.row-cols-lg-5 > .col {
+        flex: 0 0 100%;
+        max-width: 100%;
+    }
+    #services { padding-top: 35px; padding-bottom: 25px; }
+}
+#services .card-title {
+    font-weight: 700;
+    font-size: 1.15rem;
+    margin-top: 1rem;
+}
+#services .card-text {
+    font-size: 1rem;
+    color: #232323;
+}
+@media (max-width: 1200px) {
+    #services .row.row-cols-lg-5 > .col {
+        flex: 0 0 33.33%;
+        max-width: 33.33%;
+    }
+}
+
+/* ==== Proyectos ==== */
+#projects .row {
+    flex-wrap: wrap;
+}
+#projects img {
+    width: 100% !important;
+    height: 160px !important;
+    object-fit: cover !important;
+    background: #f8f9fa;
+    border-radius: 12px !important;
+    box-shadow: 0 4px 20px rgba(34,181,115,0.07);
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    transition: transform .2s;
+}
+#projects img:hover {
+    transform: scale(1.04);
+    box-shadow: 0 8px 32px rgba(34,181,115,0.11);
+}
+@media (max-width: 991px) {
+    #projects img { height: 110px !important; }
+}
+@media (max-width: 767px) {
+    #projects img { height: 80px !important; }
+    #projects .col-6 { flex: 0 0 50%; max-width: 50%; }
+}
+
+/* ==== About ==== */
+#about img {
+    max-width: 350px;
+    margin: 0 auto;
+    display: block;
+    width: 100%;
+}
+@media (max-width: 991px) {
+    #about .row {
+        flex-direction: column;
+        text-align: center;
+    }
+    #about img { margin-top: 22px; }
+}
+.contact-info p, .contact-info a {
+  color: #353535;
+  font-size: 1rem;
+  margin-bottom: 0.3rem;
+}
+.contact-info h5 {
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+}
+
+/* ==== Botones ==== */
+.btn-success, .btn-success:active {
+    background: #22b573 !important;
+    border: none;
+    color: #fff !important;
+}
+.btn-success:hover {
+    background: #188a45 !important;
+    color: #fff !important;
+}
+
+/* ==== Footer ==== */
+footer {
+    background: #22313F;
+    color: #f7f7f7;
+    padding: 1.2rem 0 0.8rem 0;
+}
+footer small {
+    color: #ddd;
+}
+
+/* ==== Formularios ==== */
+form .form-control {
+    border-radius: 8px;
+    border: 1px solid #ccd;
+    box-shadow: none;
+    margin-bottom: 12px;
+}
+form .form-control:focus {
+    border-color: #22b573;
+    box-shadow: 0 0 0 0.15rem rgba(34,181,115,.14);
+}
+
+/* ==== Responsividad General ==== */
+@media (max-width: 600px) {
+    h2, .h2 { font-size: 1.2rem !important; }
+    #services .card { margin-bottom: 12px; }
+    #hero .btn { padding: 10px 25px; font-size: 1rem;}
+    section { padding-top: 18px; padding-bottom: 15px;}
+}
